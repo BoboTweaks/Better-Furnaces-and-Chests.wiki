@@ -6,7 +6,7 @@ Welcome to the **Better Furnaces & Chests** configuration guide! This document e
 
 ## 📂 File Location
 The configuration file is automatically generated the first time you run the mod. You can find it at:
-`[your_minecraft_folder]/serverconfig/better-furnaces-and-chests.cfg`
+`[your_minecraft_folder]/config/better-furnaces-and-chests.cfg`
 
 > [!TIP]
 > Changes made to the config file can be reloaded in-game without restarting using the `/reload` command!
