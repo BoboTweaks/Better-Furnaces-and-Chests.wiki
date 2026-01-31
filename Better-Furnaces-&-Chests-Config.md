@@ -37,12 +37,12 @@ Each chest tier can be individually customized for capacity, durability, and too
 ## 📦 Furnace Configuration
 Boost your smelting efficiency by tweaking the speed multipliers for each furnace tier.
 
-| Category | Speed Multiplier | Hardness | Requires Pickaxe? | Pickaxe Tier |
-| :--- | :---: | :---: | :---: | :---: |
-| **Iron** | 2.0x | 1.5 | False | 0 |
-| **Gold** | 3.0x | 1.5 | False | 0 |
-| **Diamond** | 4.0x | 1.5 | False | 0 |
-| **Netherite** | 8.0x | 1.5 | False | 0 |
+| Category | Speed Multiplier | Hardness | Items Consumed | Output Multiplier | Requires Pickaxe? | Pickaxe Tier |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Iron** | 2.0x | 1.5 | 1 | 1 | False | 0 |
+| **Gold** | 3.0x | 1.5 | 1 | 1 | False | 0 |
+| **Diamond** | 4.0x | 1.5 | 1 | 1 | False | 0 |
+| **Netherite** | 8.0x | 1.5 | 1 | 1 | False | 0 |
 
 ### 🔍 Parameter Breakdown
 - **`speed`**: The smelting efficiency multiplier. (e.g., `2.0` means it smelts items twice as fast as a vanilla furnace).
