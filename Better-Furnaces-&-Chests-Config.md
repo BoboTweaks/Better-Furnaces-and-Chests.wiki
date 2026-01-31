@@ -47,6 +47,8 @@ Boost your smelting efficiency by tweaking the speed multipliers for each furnac
 ### 🔍 Parameter Breakdown
 - **`speed`**: The smelting efficiency multiplier. (e.g., `2.0` means it smelts items twice as fast as a vanilla furnace).
 - **`hardness`**: Breaking time (Vanilla Furnace is `3.5`).
+- **`itemsConsumed`**: Number of items consumed from the input slot per smelting operation.
+- **`outputMultiplier`**: Multiplier for the result of the smelting operation.
 - **`requiresPickaxe`**: If set to `true`, a pickaxe is required to retrieve the block.
 - **`pickaxeTier`**: Defines the minimum material level required.
 
