@@ -5,10 +5,12 @@ Welcome to the **Better Furnaces & Chests** configuration guide! This document e
 ---
 
 ## 📂 File Location
+### v1.0.0-1.1.0
 The configuration file is automatically generated the first time you run the mod. You can find it at:
-### v1.0.0-v1.1.0
 `[your_minecraft_folder]/config/better-furnaces-and-chests.cfg`
+
 ### v1.2.0+
+The configuration file is automatically generated the first time you run the mod. You can find it at:
 `[your_minecraft_folder]/serverconfig/better-furnaces-and-chests-server.cfg`
 
 > [!TIP]
@@ -31,6 +33,8 @@ Each chest tier can be individually customized for capacity, durability, and too
 - **`hardness`**: Controls how long it takes to break the block (Vanilla Chest is `2.5`).
 - **`requiresAxe`**: If set to `true`, the chest will NOT drop as an item if broken with a fist or incorrect tool.
 - **`axeTier`**: Defines the minimum material level required (if `requiresAxe` is true).
+- **`enableInputFilter`**: If set to `true`, enables the input filtering panel (v1.3.0+).
+- **`enableOutputFilter`**: If set to `true`, enables the output filtering panel (v1.3.0+).
 
 ---
 
